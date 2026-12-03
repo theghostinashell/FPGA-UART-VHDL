@@ -1,0 +1,22 @@
+# Generated Vivado project directories
+/UART_*/
+.Xil/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.dcp
+*.bit
+*.backup
+
+# License files
+*.lic
+
+# Editor settings
+.vscode/
+
+# Operating system files
+Thumbs.db
+.DS_Store
